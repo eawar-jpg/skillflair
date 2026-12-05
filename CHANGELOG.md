@@ -11,3 +11,4 @@
 - Report-a-slop issue form and a data check on every push.
 - Connector steps in the README, and the logo and wordmark.
 - Publish workflow for npm.
+- Decorated wordmarks added as a candidate pattern, and a scanner rule for neon glow shadows.
