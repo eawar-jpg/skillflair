@@ -4,17 +4,34 @@
   "patterns": [
     {
       "id": "neon-line-behind-border",
-      "name": "Neon line behind borders",
+      "name": "Neon glow and shadow behind borders",
       "format": "ui",
       "status": "candidate",
-      "description": "A glowing neon line or halo sits behind or around the border of a card or container.",
-      "detect": "A blurred or gradient line positioned behind a bordered element, or a bright colored glow hugging its edge.",
+      "description": "A glowing neon line, colored shadow or halo sits behind or around the border of a card or container.",
+      "detect": "A blurred or gradient line behind a bordered element, a bright colored glow hugging its edge, or a colored box-shadow with no offset and a wide blur.",
       "instead": "Use a plain hairline border and let spacing, type and contrast carry the emphasis.",
       "evidence": "Glow and halo effects around cards are named in two independent anti-slop catalogs.",
       "sources": [
         "https://cdn.jsdelivr.net/npm/pixelslop@0.3.8/dist/skill/resources/ai-slop-patterns.md",
         "https://botmonster.com/web-dev/impeccable-design-detector-rules-59-ai-design-tells/"
-      ]
+      ],
+      "rule": {
+        "kind": "regex",
+        "files": [
+          "css",
+          "scss",
+          "html",
+          "jsx",
+          "tsx",
+          "js",
+          "ts",
+          "vue",
+          "svelte",
+          "mdx"
+        ],
+        "pattern": "box-shadow\\s*:[^;}]*\\b0(px)?\\s+0(px)?\\s+(1[2-9]|[2-9]\\d)px(\\s+\\d+px)?\\s+(?!rgba?\\(\\s*0\\s*,\\s*0\\s*,\\s*0|#000)|\\bshadow-\\[0_0_\\d+px|\\bshadow-(purple|violet|indigo|blue|sky|cyan|teal|emerald|green|lime|pink|fuchsia|rose)-\\d{3}\\b",
+        "flags": "i"
+      }
     },
     {
       "id": "default-purple-gradient",
@@ -925,6 +942,16 @@
         "https://deepwiki.com/blader/humanizer/3.4-style-patterns",
         "https://aismells.pages.dev/emphasis-epidemic.html"
       ]
+    },
+    {
+      "id": "decorated-wordmarks",
+      "name": "Decorated wordmarks",
+      "format": "image",
+      "status": "candidate",
+      "description": "A wordmark with decoration that carries no meaning: a gradient fill, swoosh, shadow, ornament or a letter swapped for an icon.",
+      "detect": "A logo wordmark where letters are embellished, outlined, shaded or replaced, instead of being set plainly.",
+      "instead": "Set the name in one typeface, one weight and one color. Add at most one custom detail, and only if it ties to the mark.",
+      "evidence": "Added as a candidate from review of AI-made logos. Not yet measured in the lab."
     }
   ]
 }
