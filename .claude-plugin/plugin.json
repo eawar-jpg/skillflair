@@ -1,0 +1,9 @@
+{
+  "name": "skillflair",
+  "description": "Your coding agent, minus today's design slop. An updated list of the slop AI keeps producing in interfaces, decks, posters and documents, and skills that keep your agent away from it.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Skillflair"
+  },
+  "license": "MIT"
+}

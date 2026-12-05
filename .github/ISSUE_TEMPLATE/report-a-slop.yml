@@ -1,0 +1,34 @@
+name: Report a slop
+description: Tell us about a design cliché that AI keeps producing.
+title: "[Slop] "
+labels: ["candidate"]
+body:
+  - type: dropdown
+    id: format
+    attributes:
+      label: Format
+      options:
+        - Web or app interface
+        - Presentation or deck
+        - Poster or print
+        - Document or PDF
+        - Image or graphic
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What keeps appearing
+      description: Describe the pattern in a sentence or two.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshot or example
+      description: Drag in an image, or paste a link.
+  - type: input
+    id: source
+    attributes:
+      label: Agent and prompt
+      description: Which AI tool produced it, and roughly what you asked for.

@@ -1,0 +1,11 @@
+{
+  "id": "short-hyphenated-id",
+  "name": "Plain name",
+  "format": "ui",
+  "status": "candidate",
+  "description": "What the pattern is.",
+  "detect": "How to recognize it in a finished work.",
+  "instead": "What to do in its place.",
+  "evidence": "Why it is listed.",
+  "sources": ["https://example.com/source"]
+}

@@ -1,0 +1,20 @@
+name: Validate
+
+on:
+  push:
+    paths: ["data/**", "skills/**", "scripts/**", ".claude-plugin/**"]
+  pull_request:
+    paths: ["data/**", "skills/**", "scripts/**", ".claude-plugin/**"]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check patterns against the schema
+        run: npx --yes ajv-cli@5 validate -s data/schema.json -d data/patterns.json --strict=false
+      - name: Check the skills and the snapshot copy
+        run: npm run check

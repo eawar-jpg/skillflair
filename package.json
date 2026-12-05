@@ -1,0 +1,45 @@
+{
+  "name": "skillflair",
+  "version": "0.1.0",
+  "description": "Your coding agent, minus today's design slop.",
+  "license": "MIT",
+  "author": "Easwar Namboothiri",
+  "homepage": "https://skillflair.easwars.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eawar-jpg/skillflair.git"
+  },
+  "bugs": {
+    "url": "https://github.com/eawar-jpg/skillflair/issues"
+  },
+  "keywords": [
+    "agent-skills",
+    "design",
+    "ai-slop",
+    "mcp",
+    "claude-code",
+    "linter"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "check": "node scripts/check-skills.mjs && node scripts/check-versions.mjs",
+    "scan": "node bin/skillflair.mjs scan",
+    "prepublishOnly": "npm run check"
+  },
+  "bin": {
+    "skillflair": "bin/skillflair.mjs"
+  },
+  "files": [
+    "bin",
+    "cli",
+    "skills",
+    "data",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

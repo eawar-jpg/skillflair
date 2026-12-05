@@ -1,0 +1,14 @@
+{
+  "name": "skillflair",
+  "description": "Skills that keep AI-made design from repeating today's clichés.",
+  "owner": {
+    "name": "Skillflair"
+  },
+  "plugins": [
+    {
+      "name": "skillflair",
+      "source": "./",
+      "description": "Keeps AI-made design from repeating today's clichés: check the feed before designing, audit existing work, and get fresh directions."
+    }
+  ]
+}
