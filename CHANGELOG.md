@@ -3,7 +3,8 @@
 ## Unreleased
 
 - New format: `video`, with 21 patterns such as melting shapes, stick-figure motion and unwanted lightning.
-- Snapshot of 81 patterns.
+- New pattern: the default browser dropdown.
+- Snapshot of 82 patterns.
 
 ## 0.1.1 (2026-12-06)
 

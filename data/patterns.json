@@ -961,6 +961,16 @@
       "detect": "Bold centered subtitles that animate every word, in the same style across most short videos.",
       "instead": "Use calm captions in the brand typeface, shown in short lines that match the speech.",
       "evidence": "Identified by the Skillflair team."
+    },
+    {
+      "id": "default-browser-dropdown",
+      "name": "Default browser dropdown",
+      "format": "ui",
+      "status": "peak",
+      "description": "A native select menu left unstyled, with the system blue highlight and a plain list that clashes with the rest of the interface.",
+      "detect": "An open select list showing the operating system's bright blue highlight, a square plain list and the system font, or a closed select with the browser's default arrow.",
+      "instead": "Build a menu that matches the interface: the same radius, type, spacing and hover color as the rest, with a clear focus state and full keyboard support.",
+      "evidence": "Identified by the Skillflair team."
     }
   ]
 }
