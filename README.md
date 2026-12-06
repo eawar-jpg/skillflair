@@ -172,7 +172,7 @@ Built by [eawar-jpg](https://github.com/eawar-jpg) and [yourbaconog](https://git
 
 ## Built with
 
-TypeScript. Pattern data is JSON and the skill is Markdown.
+JavaScript (Node.js). Pattern data is JSON and the skills are Markdown.
 
 ## License
 
