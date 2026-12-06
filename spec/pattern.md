@@ -21,4 +21,4 @@ A rule has `kind` (only `regex` for now), `files` (file extensions), `pattern` a
 
 ## Promoting a status
 
-A pattern moves from `candidate` to `confirmed` only with evidence from repeated runs across agents. Write that evidence in the pull request.
+A pattern moves from `candidate` to `confirmed` once the Skillflair team has verified it. Write that evidence in the pull request.

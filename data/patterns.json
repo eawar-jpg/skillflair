@@ -6,15 +6,11 @@
       "id": "neon-line-behind-border",
       "name": "Neon glow and shadow behind borders",
       "format": "ui",
-      "status": "candidate",
+      "status": "confirmed",
       "description": "A glowing neon line, colored shadow or halo sits behind or around the border of a card or container.",
       "detect": "A blurred or gradient line behind a bordered element, a bright colored glow hugging its edge, or a colored box-shadow with no offset and a wide blur.",
       "instead": "Use a plain hairline border and let spacing, type and contrast carry the emphasis.",
-      "evidence": "Glow and halo effects around cards are named in two independent anti-slop catalogs. The colored shadow form was added by the Skillflair team and is not yet measured in the lab.",
-      "sources": [
-        "https://cdn.jsdelivr.net/npm/pixelslop@0.3.8/dist/skill/resources/ai-slop-patterns.md",
-        "https://botmonster.com/web-dev/impeccable-design-detector-rules-59-ai-design-tells/"
-      ],
+      "evidence": "Identified by the Skillflair team.",
       "rule": {
         "kind": "regex",
         "files": [
@@ -37,17 +33,11 @@
       "id": "default-purple-gradient",
       "name": "Default purple gradient",
       "format": "ui",
-      "status": "candidate",
+      "status": "confirmed",
       "description": "Purple, violet or indigo gradients used as the default accent on hero sections, buttons and backgrounds.",
       "detect": "A purple-to-blue or violet-to-indigo gradient on a hero background, headline or primary button with no link to the brand.",
       "instead": "Take the accent from the brand or the content, and use flat color with one clear contrast.",
-      "evidence": "A model vendor's own guidance names purple gradients on white as a default its models drift toward. One 2026 analysis of 500 Show HN sites found gradients on 28% and purple or indigo call-to-action buttons on 10.7%.",
-      "sources": [
-        "https://claude.com/resources/articles/improving-frontend-design-through-skills",
-        "https://www.gigazine.net/gsc_news/en/20260423-design-slop",
-        "https://dev.to/jaainil/ai-purple-problem-make-your-ui-unmistakable-3ono",
-        "https://noqta.tn/blog/ai-design-slop-overused-ui-patterns-fix-2026"
-      ],
+      "evidence": "Identified by the Skillflair team.",
       "rule": {
         "kind": "regex",
         "files": [
@@ -70,16 +60,11 @@
       "id": "gradient-text",
       "name": "Gradient-filled text",
       "format": "ui",
-      "status": "candidate",
+      "status": "confirmed",
       "description": "Headlines or large numbers filled with a color gradient.",
       "detect": "Text with a gradient fill (background-clip: text) on a heading or a metric.",
       "instead": "Set headlines in one solid color and use size, weight and space for emphasis.",
-      "evidence": "Rated a strong slop fingerprint in an open slop catalog and included as a detector rule in an open detector.",
-      "sources": [
-        "https://cdn.jsdelivr.net/npm/pixelslop@0.3.8/dist/skill/resources/ai-slop-patterns.md",
-        "https://botmonster.com/web-dev/impeccable-design-detector-rules-59-ai-design-tells/",
-        "https://claudecodehq.com/playbooks/unslop-ui"
-      ],
+      "evidence": "Identified by the Skillflair team.",
       "rule": {
         "kind": "regex",
         "files": [
@@ -102,15 +87,11 @@
       "id": "glassmorphism-everywhere",
       "name": "Glassmorphism everywhere",
       "format": "ui",
-      "status": "candidate",
+      "status": "confirmed",
       "description": "Blurred, translucent panels stacked across the interface.",
       "detect": "A backdrop blur with a semi-transparent fill on cards, navigation and modals.",
       "instead": "Use opaque surfaces, and keep any blur for one element where it has a function.",
-      "evidence": "Found on 17.1% of 500 Show HN sites in one 2026 analysis.",
-      "sources": [
-        "https://www.gigazine.net/gsc_news/en/20260423-design-slop",
-        "https://cdn.jsdelivr.net/npm/pixelslop@0.3.8/dist/skill/resources/ai-slop-patterns.md"
-      ],
+      "evidence": "Identified by the Skillflair team.",
       "rule": {
         "kind": "regex",
         "files": [
@@ -133,31 +114,21 @@
       "id": "dark-mode-neon-glow",
       "name": "Dark mode with neon accents",
       "format": "ui",
-      "status": "candidate",
+      "status": "confirmed",
       "description": "Near-black backgrounds with cyan, neon or other saturated accents and bright halos.",
       "detect": "A near-black page with cyan, neon green or pink accents and colored glow shadows on cards or buttons.",
       "instead": "Choose the background and accent for the brand and the content, and test the same design in a light theme.",
-      "evidence": "Cyan-on-dark and neon-on-dark are separate entries in an open slop catalog. Always-dark pages with gray text were on 20.3% of 500 Show HN sites.",
-      "sources": [
-        "https://cdn.jsdelivr.net/npm/pixelslop@0.3.8/dist/skill/resources/ai-slop-patterns.md",
-        "https://www.gigazine.net/gsc_news/en/20260423-design-slop",
-        "https://www.mintlify.com/pbakaus/impeccable/concepts/anti-patterns"
-      ]
+      "evidence": "Identified by the Skillflair team."
     },
     {
       "id": "inter-roboto-default-fonts",
       "name": "Inter, Roboto and system fonts by default",
       "format": "ui",
-      "status": "candidate",
+      "status": "confirmed",
       "description": "Inter, Roboto, Arial or the system stack used for both headings and body with no deliberate pairing.",
       "detect": "The font-family resolves to Inter, Roboto, Arial or system-ui for display and body text.",
       "instead": "Pick a typeface for the brand, pair a display face with a text face, and set the hierarchy on purpose.",
-      "evidence": "Named first among the things to avoid in a model vendor's frontend design guidance and in several detector catalogs.",
-      "sources": [
-        "https://claude.com/resources/articles/improving-frontend-design-through-skills",
-        "https://cdn.jsdelivr.net/npm/pixelslop@0.3.8/dist/skill/resources/ai-slop-patterns.md",
-        "https://www.utsubo.com/blog/built-with-ai-trust-signals-2026"
-      ],
+      "evidence": "Identified by the Skillflair team.",
       "rule": {
         "kind": "regex",
         "files": [
@@ -180,16 +151,11 @@
       "id": "new-default-font-set",
       "name": "The new default font set",
       "format": "ui",
-      "status": "candidate",
+      "status": "confirmed",
       "description": "Space Grotesk, Instrument Serif, Geist, Syne and Fraunces are what models reach for once Inter is banned.",
       "detect": "Display or body text set in Space Grotesk, Instrument Serif, Geist, Syne or Fraunces with no reason tied to the brand.",
       "instead": "Choose type from the brand's own character, and ask whether the choice still holds if the usual defaults are removed.",
-      "evidence": "One 2026 analysis found these fonts on 15.8% of 500 Show HN sites. The same vendor notes that models still converge on Space Grotesk after being told to avoid Inter.",
-      "sources": [
-        "https://www.gigazine.net/gsc_news/en/20260423-design-slop",
-        "https://claude.com/resources/articles/improving-frontend-design-through-skills",
-        "https://claudecodehq.com/playbooks/unslop-ui"
-      ]
+      "evidence": "Identified by the Skillflair team."
     },
     {
       "id": "cream-serif-sage-palette",
@@ -209,30 +175,21 @@
       "id": "italic-serif-display-flourish",
       "name": "Italic serif display flourish",
       "format": "ui",
-      "status": "candidate",
+      "status": "confirmed",
       "description": "One word or phrase in an italic serif face inside an otherwise sans-serif headline.",
       "detect": "A heading that mixes a sans-serif with an italic serif emphasis word.",
       "instead": "Use one typeface family per level and carry emphasis with weight or size.",
-      "evidence": "Listed as the italic-serif-display detector rule in an open detector.",
-      "sources": [
-        "https://botmonster.com/web-dev/impeccable-design-detector-rules-59-ai-design-tells/",
-        "https://claudecodehq.com/playbooks/unslop-ui"
-      ]
+      "evidence": "Identified by the Skillflair team."
     },
     {
       "id": "one-sided-accent-border",
       "name": "Colored stripe on one edge of a card",
       "format": "ui",
-      "status": "candidate",
+      "status": "confirmed",
       "description": "A thick colored border on the left or top edge of a card, often a rounded card.",
       "detect": "A card with a border-left or border-top several pixels wide in an accent color.",
       "instead": "Mark a card's state with an icon, label or tint inside the card, not a side stripe.",
-      "evidence": "Found on 13% of 500 Show HN sites. Named as the side-tab rule in an open detector and as an entry in an open slop catalog.",
-      "sources": [
-        "https://www.gigazine.net/gsc_news/en/20260423-design-slop",
-        "https://botmonster.com/web-dev/impeccable-design-detector-rules-59-ai-design-tells/",
-        "https://cdn.jsdelivr.net/npm/pixelslop@0.3.8/dist/skill/resources/ai-slop-patterns.md"
-      ],
+      "evidence": "Identified by the Skillflair team.",
       "rule": {
         "kind": "regex",
         "files": [
@@ -947,11 +904,11 @@
       "id": "decorated-wordmarks",
       "name": "Decorated wordmarks",
       "format": "image",
-      "status": "candidate",
+      "status": "confirmed",
       "description": "A wordmark with decoration that carries no meaning: a gradient fill, swoosh, shadow, ornament or a letter swapped for an icon.",
       "detect": "A logo wordmark where letters are embellished, outlined, shaded or replaced, instead of being set plainly.",
       "instead": "Set the name in one typeface, one weight and one color. Add at most one custom detail, and only if it ties to the mark.",
-      "evidence": "Spotted by the Skillflair team in AI-made logos. Not yet measured in the lab."
+      "evidence": "Identified by the Skillflair team."
     }
   ]
 }

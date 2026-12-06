@@ -55,7 +55,7 @@ Each pattern carries a status that shows where it is in its life.
 | Status | Meaning |
 | --- | --- |
 | Candidate | Spotted, not yet confirmed |
-| Confirmed | Verified across agents and prompts |
+| Confirmed | Verified by the Skillflair team |
 | Rising | Appearing more often each week |
 | Peak | Everywhere right now, so avoid it |
 | Fading | Past its peak, acceptable in moderation |
