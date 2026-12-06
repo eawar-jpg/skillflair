@@ -2,9 +2,18 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.eawar-jpg/skillflair",
   "title": "Skillflair",
-  "description": "A live list of the design cliches AI tools overuse, with how to detect and replace each one.",
-  "version": "0.1.1",
+  "description": "Your AI agent, minus today's design slop. For designers and engineers who care how things look.",
+  "version": "0.1.2",
   "websiteUrl": "https://skillflair.easwars.com",
+  "icons": [
+    {
+      "src": "https://skillflair.easwars.com/skillflair-icon-2.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/eawar-jpg/skillflair",
     "source": "github"
