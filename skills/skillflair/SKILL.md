@@ -1,6 +1,6 @@
 ---
 name: skillflair
-description: Use before producing any visual design work (web or app interfaces, slides, posters, documents, graphics). Tells the agent which AI design clichés to avoid right now and what to do instead.
+description: Use before producing any visual design work (web or app interfaces, slides, posters, documents, graphics, videos). Tells the agent which AI design clichés to avoid right now and what to do instead.
 ---
 
 # Skillflair
@@ -9,7 +9,7 @@ Skillflair tracks the design patterns AI tools overuse right now. Check it befor
 
 ## When to use
 
-Whenever you create or restyle something visual: an interface, a slide deck, a poster, a document layout, a graphic.
+Whenever you create or restyle something visual: an interface, a slide deck, a poster, a document layout, a graphic, a video.
 
 ## Steps
 

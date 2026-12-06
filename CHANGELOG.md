@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- New format: `video`, with 21 patterns such as melting shapes, stick-figure motion and unwanted lightning.
+- Snapshot of 81 patterns.
+
 ## 0.1.1 (2026-12-06)
 
 - Snapshot of 60 patterns, each with a status: confirmed, rising, peak or fading.

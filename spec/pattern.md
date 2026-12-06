@@ -6,7 +6,7 @@ Every pattern in `data/patterns.json` follows `data/schema.json`.
 | --- | --- | --- |
 | `id` | yes | Lowercase words joined by hyphens. Never changes once published. |
 | `name` | yes | Short and plain. |
-| `format` | yes | `ui`, `slides`, `poster`, `document` or `image`. |
+| `format` | yes | `ui`, `slides`, `poster`, `document`, `image` or `video`. |
 | `status` | yes | New patterns are always `candidate`. |
 | `description` | yes | What the pattern is. |
 | `detect` | yes | How to recognize it in a finished work. |

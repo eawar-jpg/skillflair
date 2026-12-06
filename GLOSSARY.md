@@ -2,7 +2,7 @@
 
 - **Slop**: a design choice AI tools reach for by default, so many outputs end up looking alike.
 - **Pattern**: one named slop, with a description, a way to detect it and what to do instead.
-- **Format**: where a pattern shows up: `ui`, `slides`, `poster`, `document` or `image`.
+- **Format**: where a pattern shows up: `ui`, `slides`, `poster`, `document`, `image` or `video`.
 - **Status**: how well a pattern is established: `candidate`, `confirmed`, `rising`, `peak` or `fading`.
 - **Candidate**: spotted and sourced, not yet verified by Skillflair. Every new pattern starts here.
 - **Feed**: the live list of patterns, served by the private connector.

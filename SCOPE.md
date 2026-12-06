@@ -2,7 +2,7 @@
 
 Skillflair is:
 
-- A feed of the design clichés AI tools overuse, across interfaces, slides, posters, documents and images.
+- A feed of the design clichés AI tools overuse, across interfaces, slides, posters, documents, images and videos.
 - A set of skills that make agents avoid those clichés, audit finished work and propose fresh directions.
 
 Skillflair is not:

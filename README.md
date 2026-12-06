@@ -7,7 +7,7 @@
 
 **Your coding agent, minus today's design slop.**
 
-A live feed of the design clichés AI keeps producing, in interfaces, slide decks, posters, documents and graphics, with fresh alternatives to use instead.
+A live feed of the design clichés AI keeps producing, in interfaces, slide decks, posters, documents, graphics and videos, with fresh alternatives to use instead.
 
 [![npm](https://img.shields.io/npm/v/skillflair?style=flat-square)](https://www.npmjs.com/package/skillflair)
 ![Code license](https://img.shields.io/badge/code-MIT-blue?style=flat-square)
@@ -43,6 +43,7 @@ Slop is not limited to web interfaces. Skillflair tracks it wherever AI makes vi
 | Posters and print | Familiar layouts and color treatments |
 | Documents and PDFs | Boilerplate formatting and styling habits |
 | Images and graphics | Recurring visual tropes |
+| Videos | Melting shapes, stiff motion, stock music and captions |
 
 ## How it works
 
@@ -62,7 +63,7 @@ Each pattern carries a status that shows where it is in its life.
 
 ## What a pattern looks like
 
-One entry from the snapshot, which holds 60 patterns. The shape is defined in `data/schema.json`.
+One entry from the snapshot, which holds 81 patterns. The shape is defined in `data/schema.json`.
 
 ```json
 {

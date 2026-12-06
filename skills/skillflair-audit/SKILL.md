@@ -1,6 +1,6 @@
 ---
 name: skillflair-audit
-description: Use to review existing visual work (an interface, a slide deck, a poster, a document or a graphic) against the design clichés AI tools overuse right now, and list what to fix. Use when asked to review, critique or check a design for AI slop.
+description: Use to review existing visual work (an interface, a slide deck, a poster, a document, a graphic or a video) against the design clichés AI tools overuse right now, and list what to fix. Use when asked to review, critique or check a design for AI slop.
 ---
 
 # Skillflair audit
