@@ -751,6 +751,216 @@
       "detect": "A logo wordmark where letters are embellished, outlined, shaded or replaced, instead of being set plainly.",
       "instead": "Set the name in one typeface, one weight and one color. Add at most one custom detail, and only if it ties to the mark.",
       "evidence": "Identified by the Skillflair team."
+    },
+    {
+      "id": "video-unwanted-lightning",
+      "name": "Unwanted lightning and glow flashes",
+      "format": "video",
+      "status": "rising",
+      "description": "Flashes, sparks and lightning-like glow appear in shots that never asked for them.",
+      "detect": "Bright flickers or electric streaks crossing the frame or a subject, with no light source in the scene to explain them.",
+      "instead": "Add light effects only when the scene calls for them, and make the source visible in the shot.",
+      "evidence": "Identified by the Skillflair team."
+    },
+    {
+      "id": "video-stick-figure-hand-motion",
+      "name": "Stick-figure hand motion",
+      "format": "video",
+      "status": "peak",
+      "description": "Hands and fingers move stiffly, jointed like a puppet or a stick animation.",
+      "detect": "Fingers that bend at odd points, hands that jerk between poses, or gestures that look drawn rather than filmed.",
+      "instead": "Keep hands still or out of frame, or regenerate until the motion looks natural.",
+      "evidence": "Identified by the Skillflair team."
+    },
+    {
+      "id": "video-stick-man-walking",
+      "name": "Unreal stick-man walking",
+      "format": "video",
+      "status": "peak",
+      "description": "A person walks with a floaty, stiff gait and feet that slide over the ground.",
+      "detect": "Legs that swing like a stick figure, feet that do not plant, or a body that glides without weight.",
+      "instead": "Use shots where people stand, sit or are seen from far away, and cut before the walk shows.",
+      "evidence": "Identified by the Skillflair team."
+    },
+    {
+      "id": "video-melting-morphing",
+      "name": "Melting and morphing shapes",
+      "format": "video",
+      "status": "peak",
+      "description": "Faces and objects change shape from frame to frame.",
+      "detect": "A face, hand or object that bends, melts or becomes something else within one shot.",
+      "instead": "Use shorter clips and cut before the shape drifts. Keep each shot to one simple subject.",
+      "evidence": "Identified by the Skillflair team."
+    },
+    {
+      "id": "video-extra-fused-fingers",
+      "name": "Extra or fused fingers",
+      "format": "video",
+      "status": "peak",
+      "description": "Hands show the wrong number of fingers, or fingers merged together.",
+      "detect": "Count the fingers on any visible hand, and look for thumbs that split or fingers that join.",
+      "instead": "Frame hands away from the camera or crop them out, and regenerate until the count is right.",
+      "evidence": "Identified by the Skillflair team."
+    },
+    {
+      "id": "video-slow-motion-everything",
+      "name": "Everything in slow motion",
+      "format": "video",
+      "status": "peak",
+      "description": "Every shot floats at half speed, so the whole video feels dreamy and weightless.",
+      "detect": "Movement in each clip looks slowed, including actions that are normally quick.",
+      "instead": "Use normal speed by default and slow down only the single moment that earns it.",
+      "evidence": "Identified by the Skillflair team."
+    },
+    {
+      "id": "video-slow-push-in-every-shot",
+      "name": "Slow push-in on every shot",
+      "format": "video",
+      "status": "peak",
+      "description": "The same gentle zoom or dolly-in runs on each clip.",
+      "detect": "Most clips start wide and drift forward at the same pace, with no other camera movement.",
+      "instead": "Mix still, pan and handheld shots, and move the camera only when it helps the story.",
+      "evidence": "Identified by the Skillflair team."
+    },
+    {
+      "id": "video-lip-sync-drift",
+      "name": "Lip-sync drift",
+      "format": "video",
+      "status": "peak",
+      "description": "The mouth does not match the voice.",
+      "detect": "Lips that open on the wrong sounds, or a voice that starts before or after the mouth moves.",
+      "instead": "Cut away during speech, or lay the voiceover over b-roll instead of a talking face.",
+      "evidence": "Identified by the Skillflair team."
+    },
+    {
+      "id": "video-garbled-text-logos",
+      "name": "Garbled text and logos in frame",
+      "format": "video",
+      "status": "peak",
+      "description": "Signs, labels and logos come out as nonsense letters.",
+      "detect": "Any readable text in a shot that spells nothing, changes between frames, or has warped letters.",
+      "instead": "Add real text as a clean overlay in editing, and keep generated shots free of readable words.",
+      "evidence": "Identified by the Skillflair team."
+    },
+    {
+      "id": "video-same-length-clips",
+      "name": "Same-length clips",
+      "format": "video",
+      "status": "rising",
+      "description": "Every shot lasts about four to five seconds, so the rhythm never changes.",
+      "detect": "A video where cuts land at an even beat, whatever is happening on screen.",
+      "instead": "Let shot length follow the story: hold the important moments and cut quickly through the rest.",
+      "evidence": "Identified by the Skillflair team."
+    },
+    {
+      "id": "video-character-changes-between-shots",
+      "name": "Character changes between shots",
+      "format": "video",
+      "status": "peak",
+      "description": "A person's face, clothes or age shift from one shot to the next.",
+      "detect": "The same character looks different after a cut, in hair, skin, clothing or proportions.",
+      "instead": "Use one fixed reference image for the character and keep the number of cuts low.",
+      "evidence": "Identified by the Skillflair team."
+    },
+    {
+      "id": "video-floating-dust-glow-particles",
+      "name": "Floating dust and glow particles",
+      "format": "video",
+      "status": "peak",
+      "description": "Light rays, dust and sparkles are laid over every scene.",
+      "detect": "Specks drifting in the air, hazy beams and soft glow on shots with no smoke, dust or sun.",
+      "instead": "Remove the particles and use real lighting that fits the location.",
+      "evidence": "Identified by the Skillflair team."
+    },
+    {
+      "id": "video-teal-orange-grade",
+      "name": "Teal-orange grade on everything",
+      "format": "video",
+      "status": "peak",
+      "description": "The same cinematic color look is applied to every clip.",
+      "detect": "Blue-green shadows and orange skin tones on every shot, whatever the subject.",
+      "instead": "Grade to the topic and the brand, and keep one consistent palette that was picked on purpose.",
+      "evidence": "Identified by the Skillflair team."
+    },
+    {
+      "id": "video-epic-music-whoosh-cuts",
+      "name": "Epic music and whoosh transitions",
+      "format": "video",
+      "status": "peak",
+      "description": "Swelling stock music and whoosh sounds on every cut.",
+      "detect": "A rising orchestral track under a short clip, with a whoosh or impact sound on each transition.",
+      "instead": "Use quiet music that fits the scene, and let some cuts pass with no sound effect.",
+      "evidence": "Identified by the Skillflair team."
+    },
+    {
+      "id": "video-flat-default-voiceover",
+      "name": "Flat default AI voiceover",
+      "format": "video",
+      "status": "peak",
+      "description": "One of a few common AI voices, with even pacing and no pauses.",
+      "detect": "A narrator that reads every line at the same speed and pitch, with no breath or emphasis.",
+      "instead": "Pick a voice that fits the content, then edit the pacing, pauses and emphasis by hand.",
+      "evidence": "Identified by the Skillflair team."
+    },
+    {
+      "id": "video-impossible-physics",
+      "name": "Impossible physics",
+      "format": "video",
+      "status": "peak",
+      "description": "Liquid, cloth and objects ignore gravity or pass through each other.",
+      "detect": "Water that flows the wrong way, cloth that floats, or objects that merge on contact.",
+      "instead": "Keep the action simple and regenerate until the movement looks plausible.",
+      "evidence": "Identified by the Skillflair team."
+    },
+    {
+      "id": "video-looping-frozen-background-people",
+      "name": "Looping or frozen background people",
+      "format": "video",
+      "status": "rising",
+      "description": "People in the background repeat one movement or stand still.",
+      "detect": "A crowd where several people move in the same loop, or stay frozen while the camera moves.",
+      "instead": "Use empty or softly blurred backgrounds, or place real footage behind the subject.",
+      "evidence": "Identified by the Skillflair team."
+    },
+    {
+      "id": "video-shimmering-texture-flicker",
+      "name": "Shimmering texture flicker",
+      "format": "video",
+      "status": "fading",
+      "description": "Surfaces seem to boil or shimmer from frame to frame.",
+      "detect": "Skin, fabric, grass or walls with texture that crawls when the shot is paused and stepped.",
+      "instead": "Use newer models and shorter clips. This is fading as tools improve, so check each clip but do not over-correct.",
+      "evidence": "Identified by the Skillflair team."
+    },
+    {
+      "id": "video-eyes-never-blink",
+      "name": "Eyes that never blink",
+      "format": "video",
+      "status": "peak",
+      "description": "A face stares ahead without blinking or shifting its gaze.",
+      "detect": "A person on screen for several seconds with wide, fixed eyes and no natural eye movement.",
+      "instead": "Cut away before the stare gets long, or regenerate until blinks and gaze shifts look natural.",
+      "evidence": "Identified by the Skillflair team."
+    },
+    {
+      "id": "video-impossible-camera-glides",
+      "name": "Camera gliding through impossible spaces",
+      "format": "video",
+      "status": "rising",
+      "description": "The camera sweeps through windows, keyholes or walls in one smooth move.",
+      "detect": "A drone-like flight that passes through solid objects or small gaps and changes scale mid-shot.",
+      "instead": "Use ordinary camera moves that a real camera could make, and cut between locations.",
+      "evidence": "Identified by the Skillflair team."
+    },
+    {
+      "id": "video-word-by-word-yellow-captions",
+      "name": "Word-by-word yellow captions",
+      "format": "video",
+      "status": "peak",
+      "description": "Large captions pop in one word at a time, with a yellow highlight on the current word.",
+      "detect": "Bold centered subtitles that animate every word, in the same style across most short videos.",
+      "instead": "Use calm captions in the brand typeface, shown in short lines that match the speech.",
+      "evidence": "Identified by the Skillflair team."
     }
   ]
 }
