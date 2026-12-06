@@ -62,18 +62,18 @@ Each pattern carries a status that shows where it is in its life.
 
 ## What a pattern looks like
 
-An illustrative entry. The final schema will live in `data/`.
+One entry from the snapshot, which holds 60 patterns. The shape is defined in `data/schema.json`.
 
 ```json
 {
   "id": "neon-line-behind-border",
-  "name": "Neon line behind borders",
+  "name": "Neon glow and shadow behind borders",
   "format": "ui",
   "status": "confirmed",
-  "description": "A glowing line sits behind a card or container edge.",
-  "detect": "Gradient or blurred line positioned behind a bordered element.",
-  "instead": "Use a solid hairline border and let spacing and type carry the design.",
-  "first_seen": "YYYY-MM-DD"
+  "description": "A glowing neon line, colored shadow or halo sits behind or around the border of a card or container.",
+  "detect": "A blurred or gradient line behind a bordered element, a bright colored glow hugging its edge, or a colored box-shadow with no offset and a wide blur.",
+  "instead": "Use a plain hairline border and let spacing, type and contrast carry the emphasis.",
+  "evidence": "Identified by the Skillflair team."
 }
 ```
 
@@ -100,7 +100,7 @@ An illustrative entry. The final schema will live in `data/`.
 
 ### 1. Connect the live list
 
-This works today. The connector gives your agent the current list of patterns, with how to spot each one and what to do instead. No sign-in is needed.
+This works today in Claude, Claude Code, ChatGPT, Cursor, Windsurf, Lovable, Bolt, Replit, Devin and Emergent. The connector gives your agent the current list of patterns, with how to spot each one and what to do instead. No sign-in is needed.
 
 ```
 https://skillflair.easwars.com/api/mcp
@@ -153,7 +153,7 @@ Checks a folder for the patterns that have a machine rule. Add `--strict` to exi
 
 ## Open by design
 
-The skill, the schema, the detection rules and a snapshot of confirmed patterns are open. The live feed and the hosted service run separately, which keeps what you install small.
+The skill, the schema, the detection rules and a snapshot of the patterns are open. The live feed and the hosted service run separately, which keeps what you install small.
 
 - Code: [MIT](./LICENSE)
 - Pattern data: CC BY 4.0, so you can reuse it with credit.
