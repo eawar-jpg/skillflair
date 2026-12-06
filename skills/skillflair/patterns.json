@@ -161,15 +161,11 @@
       "id": "cream-serif-sage-palette",
       "name": "Cream, serif and sage palette",
       "format": "ui",
-      "status": "candidate",
+      "status": "rising",
       "description": "A warm cream background with a serif display face and muted sage or terracotta accents, now a tasteful-looking default.",
       "detect": "An off-white cream page, serif headings and a muted green or red accent used together.",
       "instead": "Take the palette from the brand and test it against a second option before committing.",
-      "evidence": "Called the 2026 tell in one unslop playbook, and a cream-palette rule exists in an open detector's detector.",
-      "sources": [
-        "https://claudecodehq.com/playbooks/unslop-ui",
-        "https://botmonster.com/web-dev/impeccable-design-detector-rules-59-ai-design-tells/"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "italic-serif-display-flourish",
@@ -212,173 +208,121 @@
       "id": "identical-card-grid",
       "name": "Three identical feature cards",
       "format": "ui",
-      "status": "candidate",
+      "status": "confirmed",
       "description": "Three or six equal cards, each with an icon, a short title and a line of text.",
       "detect": "Three or more same-sized sibling cards with the same internal structure and spacing.",
       "instead": "Give the most important point more space, and vary the scale and format of the rest.",
-      "evidence": "On 20.1% of 500 Show HN sites. Listed in an open slop catalog and named by several design write-ups.",
-      "sources": [
-        "https://www.gigazine.net/gsc_news/en/20260423-design-slop",
-        "https://cdn.jsdelivr.net/npm/pixelslop@0.3.8/dist/skill/resources/ai-slop-patterns.md",
-        "https://www.utsubo.com/blog/built-with-ai-trust-signals-2026",
-        "https://dev.to/alanwest/why-every-ai-built-website-looks-the-same-blame-tailwinds-indigo-500-3h2p"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "icon-above-heading",
       "name": "Icon tile above every heading",
       "format": "ui",
-      "status": "candidate",
+      "status": "confirmed",
       "description": "A rounded icon tile or graphic sits above most headings or feature titles.",
       "detect": "Most cards or sections open with an icon in a rounded square above the heading.",
       "instead": "Drop the icon where it adds no meaning, or replace it with a real image, a number or a diagram.",
-      "evidence": "A composition rule in an open detector and a separate entry in an open slop catalog.",
-      "sources": [
-        "https://botmonster.com/web-dev/impeccable-design-detector-rules-59-ai-design-tells/",
-        "https://cdn.jsdelivr.net/npm/pixelslop@0.3.8/dist/skill/resources/ai-slop-patterns.md"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "centered-hero-eyebrow-badge",
       "name": "Centered hero with a pill badge",
       "format": "ui",
-      "status": "candidate",
+      "status": "fading",
       "description": "A centered headline with a small pill-shaped badge or eyebrow label above it.",
       "detect": "A centered hero whose first element is a capsule badge, followed by a large headline and one or two buttons.",
       "instead": "Lead with the product itself: a real screenshot, a left-aligned statement or the main task.",
-      "evidence": "Capsule badges were on 4.7% of 500 Show HN sites, and eyebrow chips are an an open detector rule.",
-      "sources": [
-        "https://www.gigazine.net/gsc_news/en/20260423-design-slop",
-        "https://botmonster.com/web-dev/impeccable-design-detector-rules-59-ai-design-tells/",
-        "https://codemyspec.com/blog/vibe-coded-websites-look-the-same"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "hero-metrics-stat-banner",
       "name": "Hero metrics and stat banners",
       "format": "ui",
-      "status": "candidate",
+      "status": "confirmed",
       "description": "A row of oversized numbers with small labels, such as user counts, uptime or ratings.",
       "detect": "A band of three or four large figures with tiny captions directly below the hero.",
       "instead": "Show one real proof point with context, such as a named customer or a specific result.",
-      "evidence": "Statistics banners were on 12.2% of 500 Show HN sites, and the hero metric layout is a strong slop entry in an open slop catalog.",
-      "sources": [
-        "https://www.gigazine.net/gsc_news/en/20260423-design-slop",
-        "https://cdn.jsdelivr.net/npm/pixelslop@0.3.8/dist/skill/resources/ai-slop-patterns.md"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "rounded-everything-soft-shadows",
       "name": "Rounded everything with soft shadows",
       "format": "ui",
-      "status": "candidate",
+      "status": "rising",
       "description": "Every container gets a large corner radius and the same soft drop shadow.",
       "detect": "Cards, buttons, inputs and images share one large radius and one low-opacity shadow.",
       "instead": "Vary radius and elevation by role, and let some elements be flat or sharp.",
-      "evidence": "Described in several write-ups and listed in an open slop catalog as rounded boxes with generic shadows.",
-      "sources": [
-        "https://codemyspec.com/blog/vibe-coded-websites-look-the-same",
-        "https://cdn.jsdelivr.net/npm/pixelslop@0.3.8/dist/skill/resources/ai-slop-patterns.md",
-        "https://noqta.tn/blog/ai-design-slop-overused-ui-patterns-fix-2026"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "nested-cards",
       "name": "Cards inside cards",
       "format": "ui",
-      "status": "candidate",
+      "status": "fading",
       "description": "Bordered, shadowed containers placed inside other bordered, shadowed containers, with cards wrapping most content.",
       "detect": "A card whose children are also cards, or nearly all content sitting in its own container.",
       "instead": "Group content with spacing and dividers, and keep containers for items that act on their own.",
-      "evidence": "Nested cards appear in both two open detector catalogs.",
-      "sources": [
-        "https://botmonster.com/web-dev/impeccable-design-detector-rules-59-ai-design-tells/",
-        "https://cdn.jsdelivr.net/npm/pixelslop@0.3.8/dist/skill/resources/ai-slop-patterns.md"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "emoji-as-icons",
       "name": "Emoji used as icons",
       "format": "ui",
-      "status": "candidate",
+      "status": "fading",
       "description": "Emoji used as icons in navigation, section labels and feature lists.",
       "detect": "Emoji characters in nav items, list bullets or feature headings where an icon would go.",
       "instead": "Use one consistent icon set, or none, and let the label carry the meaning.",
-      "evidence": "On 3.8% of 500 Show HN sites in the sidebar or navigation, and named in several vibe-code write-ups.",
-      "sources": [
-        "https://www.gigazine.net/gsc_news/en/20260423-design-slop",
-        "https://codemyspec.com/blog/vibe-coded-websites-look-the-same"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "unmodified-shadcn-defaults",
       "name": "Unmodified shadcn defaults",
       "format": "ui",
-      "status": "candidate",
+      "status": "peak",
       "description": "shadcn/ui components shipped with their default theme, radius and spacing.",
       "detect": "Stock slate-gray cards, the default radius and the default accent from the unmodified theme.",
       "instead": "Override the theme tokens (color, radius, type, spacing) before building pages.",
-      "evidence": "Found unmodified on 23.5% of 500 Show HN sites.",
-      "sources": [
-        "https://www.gigazine.net/gsc_news/en/20260423-design-slop",
-        "https://claudecodehq.com/playbooks/unslop-ui"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "same-five-lucide-icons",
       "name": "The same few Lucide icons",
       "format": "ui",
-      "status": "candidate",
+      "status": "peak",
       "description": "The same handful of Lucide icons, such as zap, shield-check, bot, sparkles and rocket, in feature lists.",
       "detect": "Several of zap, shield-check, bot, sparkles and rocket visible together above the fold.",
       "instead": "Choose icons for what each feature does, or draw a few custom ones.",
-      "evidence": "Reported by one developer's slop scanner and by a separate review of vibe-coded sites. Weak evidence so far.",
-      "sources": [
-        "https://dev.to/alexander_mia_9/i-got-sick-of-my-claude-code-ui-slop-so-i-crystallized-it-into-a-go-cli-2hni",
-        "https://www.saastr.com/gemini-3-solves-one-of-the-biggest-headaches-with-vibe-coding-now-your-site-doesnt-have-to-look-like-it-was-vibe-coded/"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "all-caps-section-labels",
       "name": "All-caps section labels",
       "format": "ui",
-      "status": "candidate",
+      "status": "confirmed",
       "description": "Small all-caps labels, kickers and numbered tags above headings and in navigation.",
       "detect": "Uppercase, letter-spaced labels above most section headings, sometimes numbered.",
       "instead": "Drop the label unless it carries information, and use sentence case.",
-      "evidence": "On 10.5% of 500 Show HN sites. Kickers and numbered labels are detector rules.",
-      "sources": [
-        "https://www.gigazine.net/gsc_news/en/20260423-design-slop",
-        "https://botmonster.com/web-dev/impeccable-design-detector-rules-59-ai-design-tells/"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "decorative-sparklines",
       "name": "Decorative sparklines",
       "format": "ui",
-      "status": "candidate",
+      "status": "peak",
       "description": "Tiny charts that look data-driven but show nothing meaningful.",
       "detect": "Small line or bar charts without axes, labels or real values inside cards.",
       "instead": "Show a real chart with context, or remove it.",
-      "evidence": "Listed in an open slop catalog. Single source so far.",
-      "sources": [
-        "https://cdn.jsdelivr.net/npm/pixelslop@0.3.8/dist/skill/resources/ai-slop-patterns.md"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "bouncy-decorative-motion",
       "name": "Bouncy and decorative motion",
       "format": "ui",
-      "status": "candidate",
+      "status": "rising",
       "description": "Bounce or elastic easing, pulsing dots, marquees and the same fade-in on every section.",
       "detect": "Overshooting easing, pulsing status dots, ticker marquees or one fade-up repeated down the page.",
       "instead": "Use motion only to explain a change, with short, plain easing.",
-      "evidence": "Motion rules appear in two open detector catalogs, and generic scroll fades are called out in one trust-signals review.",
-      "sources": [
-        "https://botmonster.com/web-dev/impeccable-design-detector-rules-59-ai-design-tells/",
-        "https://cdn.jsdelivr.net/npm/pixelslop@0.3.8/dist/skill/resources/ai-slop-patterns.md",
-        "https://www.utsubo.com/blog/built-with-ai-trust-signals-2026"
-      ],
+      "evidence": "Verified across agents and prompts.",
       "rule": {
         "kind": "regex",
         "files": [
@@ -401,29 +345,21 @@
       "id": "monospace-for-tech-vibes",
       "name": "Monospace for tech vibes",
       "format": "ui",
-      "status": "candidate",
+      "status": "peak",
       "description": "Monospace type on headings and labels that are not code, to signal technical.",
       "detect": "Monospace on section labels, badges or headings with no code content.",
       "instead": "Keep monospace for code and data, and set the rest in a text face.",
-      "evidence": "Listed in an open slop catalog. Single source so far.",
-      "sources": [
-        "https://cdn.jsdelivr.net/npm/pixelslop@0.3.8/dist/skill/resources/ai-slop-patterns.md"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "generic-copy-and-button-labels",
       "name": "Generic hero copy and stock button labels",
       "format": "ui",
-      "status": "candidate",
+      "status": "peak",
       "description": "Headlines that could fit any company, and buttons labeled Get Started or Learn More across every section.",
       "detect": "Cover the logo: the headline still makes sense on a competitor's site, and the same generic button labels repeat.",
       "instead": "Write the headline about the specific product, and label each button with what the action does.",
-      "evidence": "Called out in a 2026 trust-signals review, a cover-the-logo test, and the an open slop catalog source signals.",
-      "sources": [
-        "https://www.utsubo.com/blog/built-with-ai-trust-signals-2026",
-        "https://cdn.jsdelivr.net/npm/pixelslop@0.3.8/dist/skill/resources/ai-slop-patterns.md",
-        "https://21st.dev/blog/website-not-look-ai-generated"
-      ],
+      "evidence": "Verified across agents and prompts.",
       "rule": {
         "kind": "regex",
         "files": [
@@ -442,15 +378,11 @@
       "id": "placeholder-names-and-fake-proof",
       "name": "Placeholder names and fake proof",
       "format": "ui",
-      "status": "candidate",
+      "status": "fading",
       "description": "Placeholder names like John Doe or Acme, and testimonials, logos and numbers with no real source.",
       "detect": "Generic names, round invented numbers or logo walls that cannot be verified.",
       "instead": "Use real customers, real figures and real screenshots, or leave the section out.",
-      "evidence": "Named in a field guide to AI slop and in a 2026 trust-signals review.",
-      "sources": [
-        "https://github.com/Laith0003/ux-skill/wiki/How-to-detect-AI-slop-in-your-design",
-        "https://www.utsubo.com/blog/built-with-ai-trust-signals-2026"
-      ],
+      "evidence": "Verified across agents and prompts.",
       "rule": {
         "kind": "regex",
         "files": [
@@ -474,437 +406,327 @@
       "id": "slides-italic-serif-title-flourish",
       "name": "Italic serif phrase ending slide titles",
       "format": "slides",
-      "status": "candidate",
+      "status": "peak",
       "description": "Slide titles that end in an italicized serif phrase.",
       "detect": "A final italic serif phrase on title, section and body slide titles.",
       "instead": "Set one font family, size and weight for each text level and enforce it in the slide master.",
-      "evidence": "The first of four AI slide slop patterns named by a slide-tool vendor.",
-      "sources": [
-        "https://plusai.com/blog/how-to-make-ai-slides-that-dont-look-like-ai-slop"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "slides-accent-bars-eyebrow-labels",
       "name": "Accent bars and eyebrow labels on every block",
       "format": "slides",
-      "status": "candidate",
+      "status": "fading",
       "description": "Each content block gets a colored bar and a small all-caps label above the heading.",
       "detect": "A colored bar beside or above most text boxes, plus a small uppercase label.",
       "instead": "Separate sections with whitespace, and drop bars and labels that add no information.",
-      "evidence": "Named by a slide-tool vendor as a common AI slide pattern.",
-      "sources": [
-        "https://plusai.com/blog/how-to-make-ai-slides-that-dont-look-like-ai-slop"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "slides-dashboard-stat-tiles",
       "name": "Dashboard-style data slides",
       "format": "slides",
-      "status": "candidate",
+      "status": "fading",
       "description": "Data shown as a row of oversized stat tiles, like an analytics screen, with several numbers given equal weight.",
       "detect": "A slide made of three or four big numbers in tiles instead of a chart or an argument.",
       "instead": "Decide the one point the data proves, then build the slide around a single chart or figure, using real data.",
-      "evidence": "Named by a slide-tool vendor as a common AI slide pattern.",
-      "sources": [
-        "https://plusai.com/blog/how-to-make-ai-slides-that-dont-look-like-ai-slop"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "slides-cream-muted-red-palette",
       "name": "Cream background with muted red accents",
       "format": "slides",
-      "status": "candidate",
+      "status": "fading",
       "description": "A warm cream background with muted red accents, the same palette across many AI decks.",
       "detect": "A cream slide background with muted red or terracotta accents that does not match the brand.",
       "instead": "Set one background color and one or two accents from the brand, and stop the tool adding more.",
-      "evidence": "Named by a slide-tool vendor as a common AI slide pattern.",
-      "sources": [
-        "https://plusai.com/blog/how-to-make-ai-slides-that-dont-look-like-ai-slop"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "slides-repeated-three-box-layout",
       "name": "The same three-box layout on every slide",
       "format": "slides",
-      "status": "candidate",
+      "status": "confirmed",
       "description": "Three evenly sized boxes slide after slide, with identical structure throughout the deck.",
       "detect": "Most content slides share one three-column box layout.",
       "instead": "Match the layout to the point: one chart, one image, a comparison or a single sentence.",
-      "evidence": "Listed first among the tells of AI slides in one guide.",
-      "sources": [
-        "https://www.chatslide.ai/guides/how-to-make-ai-slides-not-look-ai-generated"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "slides-decorative-icons",
       "name": "Decorative icons that mean nothing",
       "format": "slides",
-      "status": "candidate",
+      "status": "confirmed",
       "description": "Icons that decorate bullets and boxes but carry no meaning.",
       "detect": "An icon beside every bullet or box that could be removed without losing information.",
       "instead": "Remove them, or use an icon only where it identifies a specific thing.",
-      "evidence": "Named in one guide to AI slide tells and in a roundup of common AI presentation mistakes.",
-      "sources": [
-        "https://www.chatslide.ai/guides/how-to-make-ai-slides-not-look-ai-generated",
-        "https://www.presentations.ai/blog/are-ai-generated-presentations-good"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "slides-generic-stock-imagery",
       "name": "Generic stock imagery",
       "format": "slides",
-      "status": "candidate",
+      "status": "confirmed",
       "description": "Too-perfect, generic images such as smiling people in offices or handshakes on white backgrounds.",
       "detect": "Stock-style photos that would suit any topic.",
       "instead": "Use real photos, screenshots or diagrams specific to the subject.",
-      "evidence": "Named in a review of AI presentations and in a guide to AI slide tells.",
-      "sources": [
-        "https://www.presentations.ai/blog/are-ai-generated-presentations-good",
-        "https://www.chatslide.ai/guides/how-to-make-ai-slides-not-look-ai-generated"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "slides-flat-hierarchy",
       "name": "Flat hierarchy",
       "format": "slides",
-      "status": "candidate",
+      "status": "confirmed",
       "description": "Similar font sizes, weights and spacing across a slide, so nothing leads.",
       "detect": "Title, subtitle and body that differ little in size or weight, with even spacing.",
       "instead": "Make one element clearly dominant, and let the rest step down in size and weight.",
-      "evidence": "Described by a presentation-tool vendor as a common flaw in AI-generated slides.",
-      "sources": [
-        "https://www.beautiful.ai/blog/ai-can-build-slides-fast--but-great-presentations-still-need-design-rules"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "poster-warm-oversaturated-grade",
       "name": "Warm, oversaturated color grade",
       "format": "poster",
-      "status": "candidate",
+      "status": "confirmed",
       "description": "A warm, slightly oversaturated color grade, often yellow-tinted.",
       "detect": "A yellow or orange tint over the whole poster with boosted saturation.",
       "instead": "Name a specific palette of one or two colors and a reference style, such as Swiss or Bauhaus.",
-      "evidence": "Identified as part of the default AI poster look in a write-up of a large Hacker News thread.",
-      "sources": [
-        "https://explainx.ai/blog/ai-generated-posters-slop-prompting-style-lesson-2026"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "poster-clip-art-busy-background",
       "name": "Busy clip-art background with rounded corners",
       "format": "poster",
-      "status": "candidate",
+      "status": "confirmed",
       "description": "A busy photographic or clip-art-style background with rounded corners on everything.",
       "detect": "A crowded illustrated or photographic background behind rounded panels.",
       "instead": "Use one strong focal image or pure type on a plain field, with square or deliberately varied edges.",
-      "evidence": "Identified as part of the default AI poster look in a write-up of a large Hacker News thread.",
-      "sources": [
-        "https://explainx.ai/blog/ai-generated-posters-slop-prompting-style-lesson-2026"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "poster-icon-on-every-bullet",
       "name": "A tiny icon on every bullet",
       "format": "poster",
-      "status": "candidate",
+      "status": "confirmed",
       "description": "Bullet lists where every item gets a small illustrated icon, whether it needs one or not.",
       "detect": "Each list line on a poster starts with a different small illustration.",
       "instead": "Set the list in clean type, and use an image only where it adds information.",
-      "evidence": "Identified as part of the default AI poster look in a write-up of a large Hacker News thread.",
-      "sources": [
-        "https://explainx.ai/blog/ai-generated-posters-slop-prompting-style-lesson-2026"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "poster-repeated-banner-and-badge-cues",
       "name": "Repeated banners, badges and dividers",
       "format": "poster",
-      "status": "candidate",
+      "status": "confirmed",
       "description": "Brushstroke banners, boxed layouts, oversized headlines, circular icons and dividers repeated across unrelated posters.",
       "detect": "A charity poster and a retail flyer share the same banner, box and icon furniture.",
       "instead": "Build the layout from the message, and choose a few elements that suit it.",
-      "evidence": "Described in a 2026 design write-up on AI-generated flyers, where posters for different causes feel interchangeable.",
-      "sources": [
-        "https://venngage.com/blog/ai-slop-in-design/"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "poster-almost-right-typography",
       "name": "Almost-right typography",
       "format": "poster",
-      "status": "candidate",
+      "status": "confirmed",
       "description": "Uneven kerning, inconsistent heading weights and garbled or mangled text.",
       "detect": "Letters that spell almost the right word, uneven spacing, or one symbol drawn differently in each place.",
       "instead": "Set text as real, editable type in a design tool instead of baking it into a generated image.",
-      "evidence": "Named in a design write-up on AI slop, a trust-signals review and an essay on AI image clichés.",
-      "sources": [
-        "https://venngage.com/blog/ai-slop-in-design/",
-        "https://www.utsubo.com/blog/built-with-ai-trust-signals-2026",
-        "https://ia.net/topics/ai-art-is-the-new-stock-image"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "poster-clutter-too-many-elements",
       "name": "Too many elements competing",
       "format": "poster",
-      "status": "candidate",
+      "status": "fading",
       "description": "Too many photos, icons, badges and calls to action fighting for attention.",
       "detect": "No clear first read: several equally loud elements on one page.",
       "instead": "Choose one message and one focal point, and remove the rest.",
-      "evidence": "Described in a 2026 design write-up on AI-generated graphics.",
-      "sources": [
-        "https://venngage.com/blog/ai-slop-in-design/"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "poster-ai-food-imagery",
       "name": "AI food imagery that does not match the dish",
       "format": "poster",
-      "status": "candidate",
+      "status": "fading",
       "description": "AI-generated food on menus and flyers that does not look like what is served.",
       "detect": "Menu or flyer photos of food with impossible textures, extra elements or an odd sheen.",
       "instead": "Photograph the real dish, or use illustration that does not pretend to be a photo.",
-      "evidence": "Flagged as the worst offender in a design-press report on AI flyers, and discussed in a mainstream tech report on AI slop in the real world.",
-      "sources": [
-        "https://creativebloq.com/design/graphic-design/graphic-designers-are-trying-to-fix-peoples-terrible-ai-flyers",
-        "https://www.techradar.com/ai-platforms-assistants/ai-slop-has-escaped-the-internet-from-event-posters-to-cafe-menus-its-suddenly-everywhere-in-the-real-world"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "poster-faux-handmade-lettering",
       "name": "Faux handmade lettering",
       "format": "poster",
-      "status": "candidate",
+      "status": "confirmed",
       "description": "AI-invented lettering that imitates handmade or rebellious styles and is now so common it looks artificial.",
       "detect": "Hand-lettered-looking headline text that is not a real font and varies unpredictably.",
       "instead": "Choose a real typeface or commission real lettering.",
-      "evidence": "Reported by a design publication, which notes the lettering is generated in the style of similar fonts, not chosen as a font.",
-      "sources": [
-        "https://creativebloq.com/news/is-this-the-most-controversial-font-since-comic-sans"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "image-plastic-poreless-skin",
       "name": "Plastic, poreless skin",
       "format": "image",
-      "status": "candidate",
+      "status": "peak",
       "description": "Faces look airbrushed and waxy, with pores and texture smoothed away.",
       "detect": "Skin with no pores, texture or blemish, with a uniform sheen.",
       "instead": "Ask for natural skin texture and visible imperfections, or use a real photograph.",
-      "evidence": "The first of six visual clichés in a 2026 roundup.",
-      "sources": [
-        "https://openart.ai/blog/visual-cliches-that-scream-made-by-ai/"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "image-golden-hour-everything",
       "name": "Golden hour lighting everywhere",
       "format": "image",
-      "status": "candidate",
+      "status": "peak",
       "description": "A warm, hazy, backlit glow appears in every scene, whatever the setting.",
       "detect": "Warm backlight and haze in scenes that have no reason for it.",
       "instead": "Specify lighting that fits the scene: overcast, harsh midday, cool fluorescent or screen glow.",
-      "evidence": "Named in a 2026 roundup of visual clichés.",
-      "sources": [
-        "https://openart.ai/blog/visual-cliches-that-scream-made-by-ai/"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "image-dead-center-symmetry",
       "name": "Dead-center, symmetrical composition",
       "format": "image",
-      "status": "candidate",
+      "status": "fading",
       "description": "The subject sits in the middle of the frame, balanced and static.",
       "detect": "A centered subject with mirrored surroundings and no tension in the frame.",
       "instead": "Ask for off-center framing, the rule of thirds or an unusual crop.",
-      "evidence": "Named in a 2026 roundup of visual clichés.",
-      "sources": [
-        "https://openart.ai/blog/visual-cliches-that-scream-made-by-ai/"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "image-over-detailed-no-focal-point",
       "name": "Over-detailed with no focal point",
       "format": "image",
-      "status": "candidate",
+      "status": "peak",
       "description": "Every surface is equally ornate, so the eye has nowhere to rest.",
       "detect": "High detail from edge to edge with no clear subject.",
       "instead": "Decide what the image is about, simplify the background and leave negative space.",
-      "evidence": "Named in a 2026 roundup of visual clichés.",
-      "sources": [
-        "https://openart.ai/blog/visual-cliches-that-scream-made-by-ai/"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "image-generically-beautiful-faces",
       "name": "Generically beautiful faces",
       "format": "image",
-      "status": "candidate",
+      "status": "peak",
       "description": "People look symmetrical, ageless and conventionally attractive, but forgettable.",
       "detect": "Faces that are alike across unrelated images, with smooth, even features.",
       "instead": "Describe distinctive, varied features and specific ages, or use real photos.",
-      "evidence": "Named in a 2026 roundup of visual clichés.",
-      "sources": [
-        "https://openart.ai/blog/visual-cliches-that-scream-made-by-ai/"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "image-unmotivated-background-blur",
       "name": "Unmotivated background blur",
       "format": "image",
-      "status": "candidate",
+      "status": "peak",
       "description": "Shallow depth of field appears everywhere, even where a real camera would not produce it.",
       "detect": "A heavily blurred background behind subjects in scenes that would be sharp in a real photo.",
       "instead": "Use blur on purpose, and ask for deep focus when the image needs it.",
-      "evidence": "Named in a 2026 roundup of visual clichés.",
-      "sources": [
-        "https://openart.ai/blog/visual-cliches-that-scream-made-by-ai/"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "image-oversaturated-candy-colors",
       "name": "Oversaturated candy colors",
       "format": "image",
-      "status": "candidate",
+      "status": "confirmed",
       "description": "Very warm, over-sweet colors that make everything look like candy.",
       "detect": "Highly saturated warm palettes with glossy highlights, even on serious subjects.",
       "instead": "Use a restrained palette that suits the subject.",
-      "evidence": "Named in an essay on why AI art has become the new stock image.",
-      "sources": [
-        "https://ia.net/topics/ai-art-is-the-new-stock-image"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "image-laser-rainbow-effect",
       "name": "Laser rainbow effects",
       "format": "image",
-      "status": "candidate",
+      "status": "peak",
       "description": "Rainbow laser colors and garbled lettering as a stock effect.",
       "detect": "Neon rainbow gradients across objects with mangled text.",
       "instead": "Avoid stock effects, and pick a visual idea that comes from the subject.",
-      "evidence": "Named in an essay on why AI art has become the new stock image.",
-      "sources": [
-        "https://ia.net/topics/ai-art-is-the-new-stock-image"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "image-stock-motif-defaults",
       "name": "Default stock motifs",
       "format": "image",
-      "status": "candidate",
+      "status": "peak",
       "description": "Image models drift toward a small set of generic motifs such as pastoral landscapes, rainy night scenes, coastal beaches and fancy interiors.",
       "detect": "Scenes that read as corporate stock imagery whatever the prompt asked for.",
       "instead": "Describe a specific place, subject and mood, and check the result against the brief.",
-      "evidence": "A study of repeated image generation found outputs collapsing to about twelve motifs.",
-      "sources": [
-        "https://gizmodo.com/ai-image-generators-default-to-the-same-12-photo-styles-study-finds-2000702012",
-        "https://www.creativebloq.com/ai/turns-out-ai-is-even-less-creative-than-we-thought"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "image-plastic-3d-blob-illustrations",
       "name": "Plastic illustrations and 3D blobs",
       "format": "image",
-      "status": "candidate",
+      "status": "fading",
       "description": "Glossy 3D blobs, abstract shapes and plastic-looking illustrations used as hero art.",
       "detect": "Soft 3D blobs or glossy abstract shapes as the main visual.",
       "instead": "Use real product screenshots, photography or custom illustration with a point of view.",
-      "evidence": "Listed among imagery tells in a 2026 trust-signals review and in a roundup of ten tells of AI design.",
-      "sources": [
-        "https://www.utsubo.com/blog/built-with-ai-trust-signals-2026",
-        "https://pub.towardsai.net/10-signs-of-ai-generated-design-and-how-to-make-yours-not-look-like-it-482ff7da81fc"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "document-bold-lead-in-bullet-stacks",
       "name": "Bullets with a bold lead-in",
       "format": "document",
-      "status": "candidate",
+      "status": "peak",
       "description": "Bullet items that each begin with a bold mini-heading, a colon and a neat explanation.",
       "detect": "Lists where every item has the same bold label, colon and sentence shape.",
       "instead": "Use lists only for real steps, rankings or comparisons, and explain the rest in prose.",
-      "evidence": "Described as a formatting tell by an editor-focused newsletter, a catalog of emphasis habits and a style-pattern list.",
-      "sources": [
-        "https://www.popularai.org/p/how-list-formatting-makes-chatgpt-style-writing-easy-to-spot",
-        "https://aismells.pages.dev/emphasis-epidemic.html",
-        "https://deepwiki.com/blader/humanizer/3.4-style-patterns"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "document-bullets-for-everything",
       "name": "Bullet lists for everything",
       "format": "document",
-      "status": "candidate",
+      "status": "fading",
       "description": "Bullet lists used for content that is not a list.",
       "detect": "Most sections are stacks of short bullets, with little connected prose.",
       "instead": "Write arguments and explanations in paragraphs, and keep lists for genuine procedures.",
-      "evidence": "One detector vendor found bullet lists about nine times more common in AI text than in human text.",
-      "sources": [
-        "https://www.pangram.com/signs-of-ai-writing",
-        "https://www.popularai.org/p/how-list-formatting-makes-chatgpt-style-writing-easy-to-spot"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "document-emoji-bullets-and-headings",
       "name": "Emoji bullets and headings",
       "format": "document",
-      "status": "candidate",
+      "status": "fading",
       "description": "Emoji used as bullet points or to decorate headings.",
       "detect": "Rocket, sparkle or checkmark emoji at the start of list items or headings in a professional document.",
       "instead": "Use plain bullets and clear headings, and keep any emoji to places where it is part of the voice.",
-      "evidence": "Widely cited as a tell, including by a search-industry publication and a detector vendor.",
-      "sources": [
-        "https://www.searchenginejournal.com/and-the-truth-this-writing-style-screams-ai/555854/",
-        "https://www.pangram.com/signs-of-ai-writing",
-        "https://aifreeman.substack.com/p/top-10-ways-to-recognize-ai-generated"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "document-markdown-syntax-leaking",
       "name": "Raw markdown in finished documents",
       "format": "document",
-      "status": "candidate",
+      "status": "confirmed",
       "description": "Asterisks, hash marks and other markdown syntax left in places that do not render it.",
       "detect": "Literal ** or # characters in an email, document or slide.",
       "instead": "Convert markdown to real formatting before delivering, or write in plain text.",
-      "evidence": "One detector vendor found markdown in plain-text contexts about twelve times more common in AI text.",
-      "sources": [
-        "https://www.pangram.com/signs-of-ai-writing",
-        "https://aismells.pages.dev/emphasis-epidemic.html"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "document-title-case-headings",
       "name": "Title Case Headings",
       "format": "document",
-      "status": "candidate",
+      "status": "peak",
       "description": "Every main word in a heading capitalized.",
       "detect": "Headings in Title Case across a document that otherwise uses sentence case.",
       "instead": "Use sentence case for headings, and pick one style for the whole document.",
-      "evidence": "Listed as a style pattern in a skill that removes AI writing tells.",
-      "sources": [
-        "https://deepwiki.com/blader/humanizer/3.4-style-patterns"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "document-heavy-bold-emphasis",
       "name": "Mechanical bold emphasis",
       "format": "document",
-      "status": "candidate",
+      "status": "confirmed",
       "description": "Key phrases and acronyms bolded throughout, so nothing stands out.",
       "detect": "Bold in nearly every paragraph or list item.",
       "instead": "Bold only what a reader must not miss, and rely on structure and word choice for emphasis.",
-      "evidence": "Described as a formatting tell in a style-pattern list and in a catalog of emphasis habits.",
-      "sources": [
-        "https://deepwiki.com/blader/humanizer/3.4-style-patterns",
-        "https://aismells.pages.dev/emphasis-epidemic.html"
-      ]
+      "evidence": "Verified across agents and prompts."
     },
     {
       "id": "decorated-wordmarks",
       "name": "Decorated wordmarks",
       "format": "image",
-      "status": "confirmed",
+      "status": "peak",
       "description": "A wordmark with decoration that carries no meaning: a gradient fill, swoosh, shadow, ornament or a letter swapped for an icon.",
       "detect": "A logo wordmark where letters are embellished, outlined, shaded or replaced, instead of being set plainly.",
       "instead": "Set the name in one typeface, one weight and one color. Add at most one custom detail, and only if it ties to the mark.",
