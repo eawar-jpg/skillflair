@@ -5,7 +5,7 @@
   <img src="assets/lockup.png" alt="Skillflair" height="64">
 </picture>
 
-**Your coding agent, minus today's design slop.**
+**Your AI agent, minus today's design slop.**
 
 A live feed of the design clichés AI keeps producing, in interfaces, slide decks, posters, documents, graphics and videos, with fresh alternatives to use instead.
 
