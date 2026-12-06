@@ -403,6 +403,26 @@
       }
     },
     {
+      "id": "wrapped-filter-chips-on-mobile",
+      "name": "Filter chips wrapped into a pile on mobile",
+      "format": "ui",
+      "status": "rising",
+      "description": "On a phone, a row of filter chips or tabs wraps onto several lines and bunches together, so the groups blur into one block.",
+      "detect": "Filter, tab or tag rows with flex-wrap or a grid that breaks onto a second and third line at phone width, with the group label sitting beside a pile of chips.",
+      "instead": "Give each group its own single line that scrolls sideways. Keep the chips from shrinking, stop the text from wrapping, and leave the page itself with no sideways scroll.",
+      "evidence": "Identified by the Skillflair team."
+    },
+    {
+      "id": "doubled-underline-on-active-nav",
+      "name": "Doubled underline on the active nav item",
+      "format": "ui",
+      "status": "rising",
+      "description": "The current page in a nav shows two underlines at once, usually a border plus a text underline from a hover or link style.",
+      "detect": "An active nav link with both a bottom border and a text-decoration underline, or a hover underline that stays on after a tap on a phone.",
+      "instead": "Mark the current page with one cue only. Pick an underline or a border, and switch the other link styles off for the active item and on touch screens.",
+      "evidence": "Identified by the Skillflair team."
+    },
+    {
       "id": "slides-italic-serif-title-flourish",
       "name": "Italic serif phrase ending slide titles",
       "format": "slides",
