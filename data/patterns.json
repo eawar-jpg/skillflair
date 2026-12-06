@@ -10,7 +10,7 @@
       "description": "A glowing neon line, colored shadow or halo sits behind or around the border of a card or container.",
       "detect": "A blurred or gradient line behind a bordered element, a bright colored glow hugging its edge, or a colored box-shadow with no offset and a wide blur.",
       "instead": "Use a plain hairline border and let spacing, type and contrast carry the emphasis.",
-      "evidence": "Glow and halo effects around cards are named in two independent anti-slop catalogs.",
+      "evidence": "Glow and halo effects around cards are named in two independent anti-slop catalogs. The colored shadow form was added by the Skillflair team and is not yet measured in the lab.",
       "sources": [
         "https://cdn.jsdelivr.net/npm/pixelslop@0.3.8/dist/skill/resources/ai-slop-patterns.md",
         "https://botmonster.com/web-dev/impeccable-design-detector-rules-59-ai-design-tells/"
@@ -951,7 +951,7 @@
       "description": "A wordmark with decoration that carries no meaning: a gradient fill, swoosh, shadow, ornament or a letter swapped for an icon.",
       "detect": "A logo wordmark where letters are embellished, outlined, shaded or replaced, instead of being set plainly.",
       "instead": "Set the name in one typeface, one weight and one color. Add at most one custom detail, and only if it ties to the mark.",
-      "evidence": "Added as a candidate from review of AI-made logos. Not yet measured in the lab."
+      "evidence": "Spotted by the Skillflair team in AI-made logos. Not yet measured in the lab."
     }
   ]
 }
