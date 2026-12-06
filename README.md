@@ -119,6 +119,18 @@ https://skillflair.easwars.com/api/mcp
   {"mcpServers":{"skillflair":{"url":"https://skillflair.easwars.com/api/mcp"}}}
   ```
 
+- **ChatGPT:** Settings, then Apps, then Advanced settings, and turn on Developer mode. Choose Create app, set the connection to Server URL, paste the address and set authentication to none. May need a paid plan.
+- **Windsurf:** open the MCP config file from the Cascade MCP menu and add this.
+
+  ```json
+  {"mcpServers":{"skillflair":{"serverUrl":"https://skillflair.easwars.com/api/mcp"}}}
+  ```
+
+- **Lovable:** Connectors, then Add custom, then MCP server. Paste the address.
+- **Bolt:** open the MCP connectors in settings, add a custom MCP server and paste the address in the URL field.
+- **Replit:** Settings, then Integrations, then Add custom, then Add personal MCP server. Name it Skillflair, paste the address and choose Test and save.
+- **Devin:** Settings, then Connections, then MCP servers, then Add a custom MCP. Choose the HTTP transport and paste the address. Needs permission to manage MCP servers.
+- **Emergent:** Advanced controls, then Select MCP tools, then New MCP server. Name it Skillflair and add the address. May need a paid plan.
 - **Any other agent:** add a remote MCP server with the address above. The tool is `get_current_slop`, with an optional `format` and `status`.
 
 ### 2. Add the skills
