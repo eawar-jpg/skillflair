@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.1 (2026-12-06)
+
+- Snapshot of 60 patterns, each with a status: confirmed, rising, peak or fading.
+- Source lists removed from the patterns.
+- New patterns: filter chips wrapped into a pile on mobile, and a doubled underline on the active nav item.
+- Connector steps for ChatGPT, Windsurf, Lovable, Bolt, Replit, Devin and Emergent.
+
 ## 0.1.0 (2026-12-05)
 
 - Three skills: `skillflair`, `skillflair-audit` and `skillflair-directions`.
