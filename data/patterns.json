@@ -971,6 +971,16 @@
       "detect": "An open select list showing the operating system's bright blue highlight, a square plain list and the system font, or a closed select with the browser's default arrow.",
       "instead": "Build a menu that matches the interface: the same radius, type, spacing and hover color as the rest, with a clear focus state and full keyboard support.",
       "evidence": "Identified by the Skillflair team."
+    },
+    {
+      "id": "default-tap-highlight-flash",
+      "name": "Default tap highlight flash",
+      "format": "ui",
+      "status": "peak",
+      "description": "Tapping a button or link on a phone or tablet flashes the browser's default blue, grey or white box over it, because no pressed state was designed.",
+      "detect": "On a touch device, tap any button, link or card and look for a rectangular flash that ignores the element's rounded corners and its colors.",
+      "instead": "Turn off the default tap flash and design a pressed state that matches the component: the same radius, a small change of shade or scale, quick and subtle.",
+      "evidence": "Identified by the Skillflair team."
     }
   ]
 }

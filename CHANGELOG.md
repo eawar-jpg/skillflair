@@ -3,9 +3,9 @@
 ## Unreleased
 
 - New format: `video`, with 21 patterns such as melting shapes, stick-figure motion and unwanted lightning.
-- New pattern: the default browser dropdown.
+- New patterns: the default browser dropdown and the default tap highlight flash.
 - Tagline now says "Your AI agent", since Skillflair covers more than code.
-- Snapshot of 82 patterns.
+- Snapshot of 83 patterns.
 
 ## 0.1.1 (2026-12-06)
 
