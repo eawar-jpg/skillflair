@@ -5,7 +5,7 @@
   <img src="assets/lockup.png" alt="Skillflair" height="64">
 </picture>
 
-**Your AI agent, minus today's design slop.**
+**Your AI agent, minus today's slop.**
 
 A live feed of the design clichés AI keeps producing, in interfaces, slide decks, posters, documents, graphics and videos, with fresh alternatives to use instead.
 
@@ -82,7 +82,7 @@ One entry from the snapshot, which holds 100 patterns. The shape is defined in `
 
 | What you are seeing | Use |
 | --- | --- |
-| Every page the agent builds has the same purple gradient and three icon cards | `skillflair`, which checks the feed before it designs |
+| Every page the agent builds has the same purple gradient and three icon cards | `skillflair`, which checks the feed before it builds |
 | You already have a design and want to know what looks generic | `skillflair-audit` |
 | You have a brief and want fresh options, not the default one | `skillflair-directions` |
 | You want a quick check on code before it ships | `skillflair scan` |

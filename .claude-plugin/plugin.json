@@ -1,6 +1,6 @@
 {
   "name": "skillflair",
-  "description": "Your AI agent, minus today's design slop. An updated list of the slop AI keeps producing in interfaces, decks, posters, documents and videos, and skills that keep your agent away from it.",
+  "description": "Your AI agent, minus today's slop. An updated list of the slop AI keeps producing in interfaces, decks, posters, documents and videos, and skills that keep your agent away from it.",
   "version": "0.1.1",
   "author": {
     "name": "Skillflair"

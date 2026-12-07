@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Tagline shortened to "Your AI agent, minus today's slop."
 - New format: `video`, with 21 patterns such as melting shapes, stick-figure motion and unwanted lightning.
 - New patterns: the default browser dropdown and the default tap highlight flash.
 - Tagline now says "Your AI agent", since Skillflair covers more than code.
