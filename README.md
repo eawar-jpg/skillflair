@@ -7,7 +7,7 @@
 
 **Your AI agent, minus today's slop.**
 
-A live feed of the design clichés AI keeps producing, in interfaces, slide decks, posters, documents, graphics and videos, with fresh alternatives to use instead.
+A live feed of the slop AI keeps producing: design clichés, unsafe habits and front-end build faults, in interfaces, slide decks, posters, documents, graphics and videos, with fresh alternatives to use instead.
 
 [![npm](https://img.shields.io/npm/v/skillflair?style=flat-square)](https://www.npmjs.com/package/skillflair)
 ![Code license](https://img.shields.io/badge/code-MIT-blue?style=flat-square)
