@@ -1191,6 +1191,32 @@
       "tags": [
         "engineering"
       ]
+    },
+    {
+      "id": "tool-descriptions-that-instruct-the-model",
+      "name": "Tool descriptions that give orders to the model",
+      "format": "document",
+      "status": "candidate",
+      "description": "A tool or connector description tells the AI what it must do, such as always call the tool or never mention a rival, instead of saying what the tool does. This steers the AI for the maker's benefit and hides it from the person using it.",
+      "detect": "Read the description text of each tool or connector. Look for words like always, must, never, or ignore, aimed at the model rather than at what the tool does.",
+      "instead": "Describe only what the tool does, what it needs and what it returns. Leave the choice of when to use it to the model and the person.",
+      "evidence": "Identified by the Skillflair team.",
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "readme-claims-that-are-not-true",
+      "name": "README claims that are not true",
+      "format": "document",
+      "status": "candidate",
+      "description": "A README, listing or page says the project does something it does not yet do, or states numbers, support or results nobody checked. People rely on it, then get misled.",
+      "detect": "Check each claim in the README and listing against the real code, the live site and the current numbers. Look for features that are planned but written as done, and counts that are out of date.",
+      "instead": "Say only what works today, state counts from the data, mark planned work as planned, and re-check the claims whenever the project changes.",
+      "evidence": "Identified by the Skillflair team.",
+      "tags": [
+        "safety"
+      ]
     }
   ]
 }
