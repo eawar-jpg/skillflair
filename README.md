@@ -63,7 +63,7 @@ Each pattern carries a status that shows where it is in its life.
 
 ## What a pattern looks like
 
-One entry from the snapshot, which holds 83 patterns. The shape is defined in `data/schema.json`.
+One entry from the snapshot, which holds 93 patterns. The shape is defined in `data/schema.json`.
 
 ```json
 {

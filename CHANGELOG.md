@@ -5,7 +5,8 @@
 - New format: `video`, with 21 patterns such as melting shapes, stick-figure motion and unwanted lightning.
 - New patterns: the default browser dropdown and the default tap highlight flash.
 - Tagline now says "Your AI agent", since Skillflair covers more than code.
-- Snapshot of 83 patterns.
+- New `safety` tag for patterns that can mislead, exclude or hurt people, with 10 new patterns such as fake urgency, hidden exit buttons and low contrast text.
+- Snapshot of 93 patterns.
 
 ## 0.1.1 (2026-12-06)
 

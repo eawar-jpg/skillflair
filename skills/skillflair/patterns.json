@@ -400,7 +400,10 @@
         ],
         "pattern": "Lorem ipsum|John Doe",
         "flags": "i"
-      }
+      },
+      "tags": [
+        "safety"
+      ]
     },
     {
       "id": "wrapped-filter-chips-on-mobile",
@@ -981,6 +984,136 @@
       "detect": "On a touch device, tap any button, link or card and look for a rectangular flash that ignores the element's rounded corners and its colors.",
       "instead": "Turn off the default tap flash and design a pressed state that matches the component: the same radius, a small change of shade or scale, quick and subtle.",
       "evidence": "Identified by the Skillflair team."
+    },
+    {
+      "id": "fake-urgency-timers",
+      "name": "Fake urgency timers and low-stock banners",
+      "format": "ui",
+      "status": "peak",
+      "description": "Countdown timers and messages like \"only 2 left\" that are not tied to real stock or a real deadline, used to rush people.",
+      "detect": "A timer that resets when the page reloads, or a scarcity message with a hard-coded number and no data behind it.",
+      "instead": "Show urgency only when it is true, from real stock or a real deadline, and say when the offer ends in plain words.",
+      "evidence": "Identified by the Skillflair team.",
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "hidden-exit-buttons",
+      "name": "Hidden cancel and close buttons",
+      "format": "ui",
+      "status": "peak",
+      "description": "Cancel, unsubscribe and close controls made small, faint or buried, next to a large bright main button.",
+      "detect": "A dismiss or cancel control with low contrast, a tiny size, or the look of plain text beside a big accent button.",
+      "instead": "Give the exit a clear label, readable contrast and a comfortable tap size, so it is as easy to find as the option to continue.",
+      "evidence": "Identified by the Skillflair team.",
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "low-contrast-text",
+      "name": "Low contrast text",
+      "format": "ui",
+      "status": "peak",
+      "description": "Pale grey on white, or dim text on dark, chosen because it looks refined but hard for many people to read.",
+      "detect": "Check body text against its background. Ordinary text below a 4.5 to 1 contrast ratio fails the WCAG AA guideline.",
+      "instead": "Raise body text to at least 4.5 to 1 contrast, and test it in bright light and on a cheap screen, not only on a good monitor.",
+      "evidence": "Identified by the Skillflair team.",
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "tiny-tap-targets",
+      "name": "Tap targets too small",
+      "format": "ui",
+      "status": "peak",
+      "description": "Buttons and links that are too small to tap, packed close together.",
+      "detect": "On a phone, tap targets smaller than about 44 by 44 pixels, or with almost no space between them.",
+      "instead": "Make touch targets at least 44 by 44 pixels with room around them, and enlarge the tappable area even if the icon stays small.",
+      "evidence": "Identified by the Skillflair team.",
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "missing-focus-states",
+      "name": "No visible keyboard focus",
+      "format": "ui",
+      "status": "peak",
+      "description": "The focus outline is removed for looks, so people using a keyboard cannot see where they are.",
+      "detect": "Press Tab through the page. If you cannot see which element is selected, the focus state is missing.",
+      "instead": "Keep a clear focus ring on every interactive element, styled to match the design, and never remove it without a replacement.",
+      "evidence": "Identified by the Skillflair team.",
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "missing-alt-text",
+      "name": "Images with no alt text",
+      "format": "ui",
+      "status": "peak",
+      "description": "Images added without a text description, so screen readers skip them or read out the file name.",
+      "detect": "Look for images with an empty or missing alt attribute, or alt text such as \"image\" or the file name.",
+      "instead": "Write a short description of what each meaningful image shows, and mark purely decorative images as decorative.",
+      "evidence": "Identified by the Skillflair team.",
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "autoplaying-motion-no-pause",
+      "name": "Auto-playing motion with no pause",
+      "format": "ui",
+      "status": "rising",
+      "description": "Looping animations, moving backgrounds and auto-playing video that start on their own with no way to stop them.",
+      "detect": "Motion that runs for more than a few seconds with no pause control, or that ignores the reduced motion setting.",
+      "instead": "Offer a pause control, respect the reduced motion setting, and keep motion short and purposeful.",
+      "evidence": "Identified by the Skillflair team.",
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "destructive-action-no-confirmation",
+      "name": "Destructive actions with no confirmation",
+      "format": "ui",
+      "status": "rising",
+      "description": "Delete, pay and send buttons that act at once, with no confirmation and no undo.",
+      "detect": "A single tap that deletes data, charges money or sends a message, with no second step and no way back.",
+      "instead": "Ask for confirmation in plain words that name the action, or offer an undo, and style destructive buttons differently from safe ones.",
+      "evidence": "Identified by the Skillflair team.",
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "missing-video-captions",
+      "name": "Video with no captions",
+      "format": "video",
+      "status": "peak",
+      "description": "Videos published without captions, or with automatic captions that nobody checked.",
+      "detect": "Play the video with the sound off. If you cannot follow it, or the captions have mistakes, they are missing or wrong.",
+      "instead": "Add accurate captions to every video with speech, check them by eye, and keep them clear of faces and key content.",
+      "evidence": "Identified by the Skillflair team.",
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "flashing-strobing-effects",
+      "name": "Flashing and strobing effects",
+      "format": "video",
+      "status": "rising",
+      "description": "Rapid flashes, strobes and flickering transitions that can bother viewers and trigger seizures in some people.",
+      "detect": "More than three flashes in any one second, or large areas of bright flicker, as the WCAG guidance warns against.",
+      "instead": "Keep flashes below three per second, avoid strobing large areas of the screen, and use a soft fade instead of a flash cut.",
+      "evidence": "Identified by the Skillflair team.",
+      "tags": [
+        "safety"
+      ]
     }
   ]
 }
