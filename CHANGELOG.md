@@ -6,7 +6,8 @@
 - New patterns: the default browser dropdown and the default tap highlight flash.
 - Tagline now says "Your AI agent", since Skillflair covers more than code.
 - New `safety` tag for patterns that can mislead, exclude or hurt people, with 10 new patterns such as fake urgency, hidden exit buttons and low contrast text.
-- Snapshot of 93 patterns.
+- New `engineering` tag for front-end build faults, with 5 new patterns such as hover styles that stick after a tap and layouts that break between breakpoints.
+- Snapshot of 98 patterns.
 
 ## 0.1.1 (2026-12-06)
 

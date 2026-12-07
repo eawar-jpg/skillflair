@@ -11,7 +11,7 @@ Every pattern in `data/patterns.json` follows `data/schema.json`.
 | `description` | yes | What the pattern is. |
 | `detect` | yes | How to recognize it in a finished work. |
 | `instead` | yes | What to do in its place. |
-| `tags` | no | `safety` marks patterns that can mislead, exclude or hurt people. |
+| `tags` | no | `safety` marks patterns that can mislead, exclude or hurt people. `engineering` marks front-end build faults, such as layouts that break between breakpoints. |
 | `evidence` | no | One or two sentences on why it is listed. |
 | `sources` | no | Links a reader can open to check it. |
 | `rule` | no | A machine check, used by `skillflair scan`. |

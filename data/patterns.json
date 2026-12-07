@@ -413,7 +413,10 @@
       "description": "On a phone, a row of filter chips or tabs wraps onto several lines and bunches together, so the groups blur into one block.",
       "detect": "Filter, tab or tag rows with flex-wrap or a grid that breaks onto a second and third line at phone width, with the group label sitting beside a pile of chips.",
       "instead": "Give each group its own single line that scrolls sideways. Keep the chips from shrinking, stop the text from wrapping, and leave the page itself with no sideways scroll.",
-      "evidence": "Identified by the Skillflair team."
+      "evidence": "Identified by the Skillflair team.",
+      "tags": [
+        "engineering"
+      ]
     },
     {
       "id": "doubled-underline-on-active-nav",
@@ -423,7 +426,10 @@
       "description": "The current page in a nav shows two underlines at once, usually a border plus a text underline from a hover or link style.",
       "detect": "An active nav link with both a bottom border and a text-decoration underline, or a hover underline that stays on after a tap on a phone.",
       "instead": "Mark the current page with one cue only. Pick an underline or a border, and switch the other link styles off for the active item and on touch screens.",
-      "evidence": "Identified by the Skillflair team."
+      "evidence": "Identified by the Skillflair team.",
+      "tags": [
+        "engineering"
+      ]
     },
     {
       "id": "slides-italic-serif-title-flourish",
@@ -973,7 +979,10 @@
       "description": "A native select menu left unstyled, with the system blue highlight and a plain list that clashes with the rest of the interface.",
       "detect": "An open select list showing the operating system's bright blue highlight, a square plain list and the system font, or a closed select with the browser's default arrow.",
       "instead": "Build a menu that matches the interface: the same radius, type, spacing and hover color as the rest, with a clear focus state and full keyboard support.",
-      "evidence": "Identified by the Skillflair team."
+      "evidence": "Identified by the Skillflair team.",
+      "tags": [
+        "engineering"
+      ]
     },
     {
       "id": "default-tap-highlight-flash",
@@ -983,7 +992,10 @@
       "description": "Tapping a button or link on a phone or tablet flashes the browser's default blue, grey or white box over it, because no pressed state was designed.",
       "detect": "On a touch device, tap any button, link or card and look for a rectangular flash that ignores the element's rounded corners and its colors.",
       "instead": "Turn off the default tap flash and design a pressed state that matches the component: the same radius, a small change of shade or scale, quick and subtle.",
-      "evidence": "Identified by the Skillflair team."
+      "evidence": "Identified by the Skillflair team.",
+      "tags": [
+        "engineering"
+      ]
     },
     {
       "id": "fake-urgency-timers",
@@ -1113,6 +1125,71 @@
       "evidence": "Identified by the Skillflair team.",
       "tags": [
         "safety"
+      ]
+    },
+    {
+      "id": "sticky-hover-on-touch",
+      "name": "Hover styles that stick after a tap",
+      "format": "ui",
+      "status": "peak",
+      "description": "On touch screens a hover style stays on after a tap until the next tap elsewhere, so links and buttons look stuck.",
+      "detect": "Tap a link or nav item on a phone, then look for an underline, color or background that stays on after you lift your finger.",
+      "instead": "Apply hover styles only where hover exists, using the hover media query, and give touch a short pressed state instead.",
+      "evidence": "Identified by the Skillflair team.",
+      "tags": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "missing-favicon-app-icon",
+      "name": "Missing or placeholder favicon and app icon",
+      "format": "ui",
+      "status": "peak",
+      "description": "The browser tab, bookmarks and home screen show a blank globe, a letter placeholder or an old logo because the icons were never set.",
+      "detect": "Open the site in a tab and bookmark it. Look for a generic globe, a stale icon, or a missing /favicon.ico.",
+      "instead": "Provide a favicon in the formats browsers expect, an Apple touch icon and a 512 pixel icon, and link them in the page head.",
+      "evidence": "Identified by the Skillflair team.",
+      "tags": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "layout-breaks-between-breakpoints",
+      "name": "Layouts that break between breakpoints",
+      "format": "ui",
+      "status": "peak",
+      "description": "The page looks right on a phone and a laptop, but breaks at tablet and in-between widths, with overlap, clipped content or sideways scrolling.",
+      "detect": "Drag the browser window slowly from 320 to 1440 pixels wide and rotate a tablet. Look for overlap, clipped text or a horizontal scrollbar.",
+      "instead": "Let the layout flex across every width, test the in-between sizes, and set breakpoints where the content breaks, not at fixed device sizes.",
+      "evidence": "Identified by the Skillflair team.",
+      "tags": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "images-embedded-in-page-code",
+      "name": "Images embedded in the page code",
+      "format": "ui",
+      "status": "rising",
+      "description": "Photos and logos pasted into the HTML as long base64 text, which bloats the page and can't be cached or swapped easily.",
+      "detect": "View the page source and look for data:image strings that run to thousands of characters.",
+      "instead": "Save images as files, compress them to sensible sizes and load them by URL, so the browser can cache them and you can replace them easily.",
+      "evidence": "Identified by the Skillflair team.",
+      "tags": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "no-social-preview-image",
+      "name": "No social preview image",
+      "format": "ui",
+      "status": "peak",
+      "description": "Links shared in chats and social apps show no image, or a badly cropped default, because no preview image was set.",
+      "detect": "Paste the page link into a chat or a social post and look for a blank card, a wrong crop or the wrong title.",
+      "instead": "Set a preview image of about 1200 by 630 pixels, with a clear title and description in the page head, and test the link in the apps people share it in.",
+      "evidence": "Identified by the Skillflair team.",
+      "tags": [
+        "engineering"
       ]
     }
   ]

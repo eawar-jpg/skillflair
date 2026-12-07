@@ -71,7 +71,8 @@
           "uniqueItems": true,
           "items": {
             "enum": [
-              "safety"
+              "safety",
+              "engineering"
             ]
           }
         },
