@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.eawar-jpg/skillflair",
   "title": "Skillflair",
-  "description": "Your AI agent, minus today's slop. For designers and engineers who care how things look.",
+  "description": "Your AI agent, minus today's slop. For builders who care how things look.",
   "version": "0.1.3",
   "websiteUrl": "https://skillflair.easwars.com",
   "icons": [
